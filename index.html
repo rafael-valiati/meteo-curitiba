@@ -2,75 +2,83 @@
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gráfico do Tempo - Curitiba</title>
     <style>
-        /* Definir o estilo do body para centralização */
+        * {
+            box-sizing: border-box;
+        }
+
         body {
             display: flex;
             align-items: center;
             justify-content: center;
             min-height: 100vh;
             margin: 0;
+            padding: 16px;
             flex-direction: column;
             text-align: center;
-            position: relative;
         }
 
-        /* Estilo para centralizar as imagens horizontalmente */
         .imagens-container {
             display: flex;
-            justify-content: center; /* Centraliza o conteúdo horizontalmente */
-            gap: 0px; /* Espaçamento horizontal entre os subcontêineres */
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0;
+            width: 100%;
         }
-        
+
         .imagens-vertical {
             display: flex;
-            flex-direction: column; /* Empilha imagens 3 e 4 verticalmente */
-            align-items: center; /* Centraliza as imagens horizontalmente */
-            gap: 0px; /* Espaçamento vertical entre as imagens */
+            flex-direction: column;
+            align-items: center;
+            gap: 0;
         }
-        
+
         .imagens-horizontal {
             display: flex;
-            flex-direction: row; /* Imagens 1 e 2 lado a lado */
-            align-items: center; /* Alinha verticalmente as imagens */
-            gap: 0px; /* Espaçamento horizontal entre as imagens */
+            flex-direction: row;
+            align-items: center;
+            gap: 0;
         }
 
-        /* Estilo individual para as imagens */
-        .imagem1 {    /* Essa é para os dados atuais */
-            width: 650px; /* Ajusta automaticamente a largura para manter a proporção */
-            height: auto; /* Define a altura da primeira imagem */
+        .imagem1 {    /* Dados atuais */
+            width: 650px;
+            max-width: 100%;
+            height: auto;
             display: block;
         }
 
-        .imagem2 {    /* Essa é para a previsão */
-            width: auto; /* Ajusta automaticamente a largura para manter a proporção */
-            height: 450px; /* Define a altura da segunda imagem */
+        .imagem2 {    /* Previsão */
+            width: auto;
+            max-width: 100%;
+            height: 450px;
             display: block;
         }
 
-        .imagem3 {    /* Essa é para os extremos */
-            width: auto; /* Ajusta automaticamente a largura para manter a proporção */
-            height: 250px; /* Define a altura da segunda imagem */
+        .imagem3 {    /* Extremos */
+            width: auto;
+            max-width: 100%;
+            height: 250px;
             display: block;
         }
 
-        .imagem4 {    /* Essa é para o mapa */
-            width: auto; /* Ajusta automaticamente a largura para manter a proporção */
-            height: 480px; /* Ajuste a altura conforme necessário */
+        .imagem4 {    /* Mapa */
+            width: auto;
+            max-width: 100%;
+            height: 480px;
             display: block;
-            margin-top: 0px; /* Espaçamento acima, separando da imagem 3 */
         }
 
-        .imagem5 {    /* Essa é para o radar */
-            width: auto; /* Ajusta automaticamente a largura para manter a proporção */
-            height: 400px; /* Ajuste a altura conforme necessário */
+        .imagem5 {    /* Radar */
+            width: auto;
+            max-width: 100%;
+            height: 400px;
             display: block;
-            margin-top: 0px; /* Espaçamento acima, separando da imagem 3 */
         }
 
-        /* Estilo para o mapa interativo de aeroportos */
+        /* Mapa interativo de aeroportos */
         .mapa-aeroportos-container {
             width: 90%;
             max-width: 1400px;
@@ -84,65 +92,95 @@
             border-radius: 6px;
         }
 
-        /* Adiciona mais espaço entre as imagens e o texto */
         .texto-final {
-            margin-top: 30px; /* Ajuste este valor conforme necessário */
-        }
-
-        /* Estilo para alinhar o primeiro h2 à esquerda */
-        .texto-final:first-of-type {
-            text-align: center;
-            width: 100%; /* Faz o elemento ocupar toda a largura disponível */
-            padding-left: 20px; /* Opcional: ajuste de espaçamento da borda esquerda */
+            margin-top: 30px;
+            width: 100%;
             font-size: 14px;
         }
 
-        /* Contêiner para o oferecimento */
         .oferecimento-container {
-            position: relative;
-            width: 100%; /* Ocupa a largura total do contêiner */
-            text-align: center;
-            padding-left: 20px;
-            margin-top: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 28px;
+            flex-wrap: wrap;
+            width: 100%;
+            margin-top: 10px;
             font-size: 14px;
         }
 
-        /* Posicionamento do QR code à direita */
+        .oferecimento-container h2 {
+            margin: 0;
+            font-size: 18px;
+        }
+
         .qr-code-container {
-            position: absolute;
-            right: 1400px; /* Distância do lado direito */
-            top: -70px;
-            text-align: center; /* Centraliza o texto e imagem no contêiner */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
-        /* Ajuste do tamanho do QR code */
         .qr-code {
-            width: 100px; /* Define a largura do QR code */
-            height: auto; /* Mantém a proporção */
-            margin-bottom: 5px; /* Aproxima o h3 ao QR code */
+            width: 100px;
+            height: auto;
+            margin-bottom: 5px;
         }
 
-        /* Remover margens do h3 para ajustá-lo ao QR code */
         .qr-code-container h3 {
             margin: 0;
-            font-size: 14px; /* Ajuste opcional do tamanho da fonte */
+            font-size: 14px;
+        }
+
+        /* Adaptação para telas verticais / celulares */
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .imagens-container {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .imagem1,
+            .imagem2,
+            .imagem3,
+            .imagem4,
+            .imagem5 {
+                width: 100%;
+                height: auto;
+            }
+
+            .mapa-aeroportos-container {
+                width: 100%;
+                margin-top: 18px;
+            }
+
+            .mapa-aeroportos {
+                height: 420px;
+            }
+
+            .oferecimento-container {
+                flex-direction: column;
+                gap: 14px;
+            }
         }
     </style>
 </head>
 <body>
     <div class="imagens-container">
-        <!-- Subcontêiner para imagens 3 e 4 -->
         <div class="imagens-vertical">
             <img src="extremes_graph.png" alt="Extremos recentes" class="imagem3">
             <img src="mapa.png" alt="Mapa de estações" class="imagem4">
         </div>
-        <!-- Subcontêiner para imagens 1 e 2 -->
+
         <div class="imagens-horizontal">
             <img src="graph.png" alt="Gráfico do Tempo Atual" class="imagem1">
         </div>
+
         <div class="imagens-vertical">
             <img src="previsao.png" alt="Previsão do Tempo" class="imagem2">
-            <img src="radar.png" alt="Previsão do Tempo" class="imagem5">
+            <img src="radar.png" alt="Radar Meteorológico" class="imagem5">
         </div>
     </div>
 
@@ -151,7 +189,7 @@
     </div>
 
     <h2 class="texto-final">Essa estação também pode ser visualizada no <a href="https://www.wunderground.com/dashboard/pws/ICURITIB28">Weather Underground.</a></h2>
-    
+
     <div class="oferecimento-container">
         <h2>Oferecimento: Rafael Valiati, BAZ.</h2>
         <div class="qr-code-container">
