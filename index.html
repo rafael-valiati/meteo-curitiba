@@ -70,6 +70,20 @@
             margin-top: 0px; /* Espaçamento acima, separando da imagem 3 */
         }
 
+        /* Estilo para o mapa interativo de aeroportos */
+        .mapa-aeroportos-container {
+            width: 90%;
+            max-width: 1400px;
+            margin-top: 25px;
+        }
+
+        .mapa-aeroportos {
+            width: 100%;
+            height: 650px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
         /* Adiciona mais espaço entre as imagens e o texto */
         .texto-final {
             margin-top: 30px; /* Ajuste este valor conforme necessário */
@@ -131,6 +145,11 @@
             <img src="radar.png" alt="Previsão do Tempo" class="imagem5">
         </div>
     </div>
+
+    <div class="mapa-aeroportos-container">
+        <iframe src="mapa_aeroportos.html" title="Mapa de Temperaturas - Aeroportos" class="mapa-aeroportos" loading="lazy"></iframe>
+    </div>
+
     <h2 class="texto-final">Essa estação também pode ser visualizada no <a href="https://www.wunderground.com/dashboard/pws/ICURITIB28">Weather Underground.</a></h2>
     
     <div class="oferecimento-container">
