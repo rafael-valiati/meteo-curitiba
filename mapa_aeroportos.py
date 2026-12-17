@@ -111,8 +111,14 @@ aeroportos = {
     "SATR": "Reconquista",
     "SARP": "Posadas",
     "SLAL": "Sucre",
-    "SCDA": "Iquique",
+    "SPJC": "Lima",
     "SAAV": "Santa Fé",
+    "SAZM": "Mar del Plata",
+    "SAZS": "Bariloche",
+    "SEQM": "Quito",
+    "SEGU": "Guayaquil",
+    "SKBO": "Bogotá",
+    "SVMI": "Caracas",
 }
 
 # 1.1 DEFINIÇÃO DO COLORMAP CUSTOMIZADO (usado apenas para colorir os pontos)
@@ -255,7 +261,7 @@ def main():
     horario_hbr = agora_utc.tz_convert("America/Sao_Paulo").strftime("%d/%m/%Y %H:%M HBR")
 
     folium.Marker(
-        location=[-31.5, -42.0],
+        location=[-26.0, -35.0],
         icon=DivIcon(
             icon_size=(200, 36),
             icon_anchor=(100, 18),
