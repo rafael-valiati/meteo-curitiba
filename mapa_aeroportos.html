@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_c52c206891324456aed9e9898e38b074 {
+                #map_0e7bf343c6782483e6349f78637014d9 {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -260,14 +260,14 @@
     
     <style>html, body, #map { width: 100%; height: 100%; margin: 0; padding: 0; }</style>
     
-            <div class="folium-map" id="map_c52c206891324456aed9e9898e38b074" ></div>
+            <div class="folium-map" id="map_0e7bf343c6782483e6349f78637014d9" ></div>
         
 </body>
 <script>
     
     
-            var map_c52c206891324456aed9e9898e38b074 = L.map(
-                "map_c52c206891324456aed9e9898e38b074",
+            var map_0e7bf343c6782483e6349f78637014d9 = L.map(
+                "map_0e7bf343c6782483e6349f78637014d9",
                 {
                     center: [-16.0, -54.0],
                     crs: L.CRS.EPSG3857,
@@ -284,7 +284,7 @@
 
         
     
-            var tile_layer_1717934accd3f48430462a4da527a7f6 = L.tileLayer(
+            var tile_layer_bccd6ae34eea246eec308a65689e7907 = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -301,29 +301,36 @@
             );
         
     
-            tile_layer_1717934accd3f48430462a4da527a7f6.addTo(map_c52c206891324456aed9e9898e38b074);
+            tile_layer_bccd6ae34eea246eec308a65689e7907.addTo(map_0e7bf343c6782483e6349f78637014d9);
         
     
-            L.terminator().addTo(map_c52c206891324456aed9e9898e38b074);
-        
-    
-            var marker_d44b31ca389eaa27939a4ff3e0ea8d01 = L.marker(
-                [-26.0, -35.0],
+            var marker_67d10d9126ae32330acb237943d965ed = L.marker(
+                [-1.379, -48.476],
                 {
 }
-            ).addTo(map_c52c206891324456aed9e9898e38b074);
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
         
     
-            var div_icon_dff3ffcc179c268e46383f50f8e45a90 = L.divIcon({
-  "html": "\n                \u003cdiv style=\"\n                    background-color: rgba(255, 255, 255, 0.85);\n                    border: 2px solid black;\n                    border-radius: 5px;\n                    padding: 5px;\n                    text-align: center;\n                    font-family: sans-serif;\n                    font-size: 10pt;\n                    font-weight: bold;\n                    color: black;\n                    \"\u003e\n                    Atualizado em:\u003cbr\u003e18/12/2026 15:04 HBR\n                \u003c/div\u003e\n            ",
-  "iconSize": [200, 36],
-  "iconAnchor": [100, 18],
+            var div_icon_efa1e186998dafbe28f8716f544c994d = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
   "className": "empty",
 });
         
     
+            marker_67d10d9126ae32330acb237943d965ed.bindTooltip(
+                `<div>
+                     Belém (SBBE): 28.0 °C (METAR 15:00)
+                 </div>`,
                 {
-                    const element = marker_d44b31ca389eaa27939a4ff3e0ea8d01.getElement();
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_67d10d9126ae32330acb237943d965ed.getElement();
                     if (element) {
                         element.style.width = "";
                         element.style.height = "";
@@ -331,7 +338,3552 @@
                         element.style.marginTop = "";
                     }
                 }
-                marker_d44b31ca389eaa27939a4ff3e0ea8d01.setIcon(div_icon_dff3ffcc179c268e46383f50f8e45a90);
+                marker_67d10d9126ae32330acb237943d965ed.setIcon(div_icon_efa1e186998dafbe28f8716f544c994d);
+            
+    
+            var marker_02ece1ef97fd377f6bfb040bd3b73403 = L.marker(
+                [-3.039, -60.05],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_aed7bf9c60a47f30f05c98cf7e82fbc7 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_02ece1ef97fd377f6bfb040bd3b73403.bindTooltip(
+                `<div>
+                     Manaus (SBEG): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_02ece1ef97fd377f6bfb040bd3b73403.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_02ece1ef97fd377f6bfb040bd3b73403.setIcon(div_icon_aed7bf9c60a47f30f05c98cf7e82fbc7);
+            
+    
+            var marker_047a0f8d03b56986e2d7354b952abd7d = L.marker(
+                [-8.708, -63.901],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_41b69d3276c92f11a5f803acafb8c77f = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_047a0f8d03b56986e2d7354b952abd7d.bindTooltip(
+                `<div>
+                     Porto Velho (SBPV): 27.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_047a0f8d03b56986e2d7354b952abd7d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_047a0f8d03b56986e2d7354b952abd7d.setIcon(div_icon_41b69d3276c92f11a5f803acafb8c77f);
+            
+    
+            var marker_7e0fb3c69f0d5e1b0419b055d9802f3c = L.marker(
+                [-9.867, -67.897],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_b79febe406e2e2b9e454d981a2c5f44a = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #a71401ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        33\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_7e0fb3c69f0d5e1b0419b055d9802f3c.bindTooltip(
+                `<div>
+                     Rio Branco (SBRB): 33.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_7e0fb3c69f0d5e1b0419b055d9802f3c.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_7e0fb3c69f0d5e1b0419b055d9802f3c.setIcon(div_icon_b79febe406e2e2b9e454d981a2c5f44a);
+            
+    
+            var marker_dc40ed68cc391d93e03f0ed12bec1a2d = L.marker(
+                [2.846, -60.69],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_cb664d0f9d2807c3ebcf1625cdea5e9a = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_dc40ed68cc391d93e03f0ed12bec1a2d.bindTooltip(
+                `<div>
+                     Boa Vista (SBBV): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_dc40ed68cc391d93e03f0ed12bec1a2d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_dc40ed68cc391d93e03f0ed12bec1a2d.setIcon(div_icon_cb664d0f9d2807c3ebcf1625cdea5e9a);
+            
+    
+            var marker_bb3f7d6c4147850e73ed24f27043a9f3 = L.marker(
+                [0.051, -51.072],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_8ddefd93b458132287723c1d73bccc47 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_bb3f7d6c4147850e73ed24f27043a9f3.bindTooltip(
+                `<div>
+                     Macapá (SBMQ): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_bb3f7d6c4147850e73ed24f27043a9f3.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_bb3f7d6c4147850e73ed24f27043a9f3.setIcon(div_icon_8ddefd93b458132287723c1d73bccc47);
+            
+    
+            var marker_96658332a29592cfcb78a5dcce8cefa8 = L.marker(
+                [-10.291, -48.357],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_05987ae60f255423ae63edd0d53ee822 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fdae35ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        24\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_96658332a29592cfcb78a5dcce8cefa8.bindTooltip(
+                `<div>
+                     Palmas (SBPJ): 24.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_96658332a29592cfcb78a5dcce8cefa8.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_96658332a29592cfcb78a5dcce8cefa8.setIcon(div_icon_05987ae60f255423ae63edd0d53ee822);
+            
+    
+            var marker_39cdd4f76300b79053396f8b0b37b38c = L.marker(
+                [-7.597, -72.774],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_0be818fcc1428774b22db1d0ea0d8912 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_39cdd4f76300b79053396f8b0b37b38c.bindTooltip(
+                `<div>
+                     Cruzeiro do Sul (SBCZ): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_39cdd4f76300b79053396f8b0b37b38c.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_39cdd4f76300b79053396f8b0b37b38c.setIcon(div_icon_0be818fcc1428774b22db1d0ea0d8912);
+            
+    
+            var marker_492236e0f480a922e6d6a3bcc2fcbfa1 = L.marker(
+                [-3.383, -64.724],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_2fb921883e74aaf24a8604549d2753d8 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #7a0403ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        35\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_492236e0f480a922e6d6a3bcc2fcbfa1.bindTooltip(
+                `<div>
+                     Tefé (SBTF): 35.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_492236e0f480a922e6d6a3bcc2fcbfa1.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_492236e0f480a922e6d6a3bcc2fcbfa1.setIcon(div_icon_2fb921883e74aaf24a8604549d2753d8);
+            
+    
+            var marker_51ef66e3bddd424584ca418543efb70a = L.marker(
+                [-2.423, -54.789],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_cc7dbd4c3a4f652dd2ee9a4dc990149b = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #7a0403ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        35\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_51ef66e3bddd424584ca418543efb70a.bindTooltip(
+                `<div>
+                     Santarém (SBSN): 35.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_51ef66e3bddd424584ca418543efb70a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_51ef66e3bddd424584ca418543efb70a.setIcon(div_icon_cc7dbd4c3a4f652dd2ee9a4dc990149b);
+            
+    
+            var marker_a31db02eabb818991d275684c0ed000d = L.marker(
+                [-4.254, -69.939],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_6f123a0a49f4067e05e37eb3743def00 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #b91e02ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        32\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_a31db02eabb818991d275684c0ed000d.bindTooltip(
+                `<div>
+                     Tabatinga (SBTT): 32.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_a31db02eabb818991d275684c0ed000d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_a31db02eabb818991d275684c0ed000d.setIcon(div_icon_6f123a0a49f4067e05e37eb3743def00);
+            
+    
+            var marker_54a13f0ea824d7f8b2483b9ad48bf8ec = L.marker(
+                [-12.694, -60.098],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_24d6e38f809a187dff39281100403fd5 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_54a13f0ea824d7f8b2483b9ad48bf8ec.bindTooltip(
+                `<div>
+                     Vilhena (SBVH): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_54a13f0ea824d7f8b2483b9ad48bf8ec.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_54a13f0ea824d7f8b2483b9ad48bf8ec.setIcon(div_icon_24d6e38f809a187dff39281100403fd5);
+            
+    
+            var marker_c2e251f95eb4e950cb79d1fceb938059 = L.marker(
+                [-5.368, -49.137],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_02e48c2df8de29f87615d88132d8fa03 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #a71401ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        33\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_c2e251f95eb4e950cb79d1fceb938059.bindTooltip(
+                `<div>
+                     Marabá (SBMA): 33.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_c2e251f95eb4e950cb79d1fceb938059.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_c2e251f95eb4e950cb79d1fceb938059.setIcon(div_icon_02e48c2df8de29f87615d88132d8fa03);
+            
+    
+            var marker_1dbb034bf3ad59e9ecd213bc48e1f153 = L.marker(
+                [-2.585, -44.234],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_8f2be8b61392add690f2b524494c0232 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_1dbb034bf3ad59e9ecd213bc48e1f153.bindTooltip(
+                `<div>
+                     São Luís (SBSL): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_1dbb034bf3ad59e9ecd213bc48e1f153.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_1dbb034bf3ad59e9ecd213bc48e1f153.setIcon(div_icon_8f2be8b61392add690f2b524494c0232);
+            
+    
+            var marker_eaa9108efb3d7bfccfcb6050178a77c4 = L.marker(
+                [-5.06, -42.824],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_1c548ee32c4c1e05e640bc100cbb69f1 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #ac6f6fff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        38\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_eaa9108efb3d7bfccfcb6050178a77c4.bindTooltip(
+                `<div>
+                     Teresina (SBTE): 38.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_eaa9108efb3d7bfccfcb6050178a77c4.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_eaa9108efb3d7bfccfcb6050178a77c4.setIcon(div_icon_1c548ee32c4c1e05e640bc100cbb69f1);
+            
+    
+            var marker_8941a6629544d126d6be1f25025bfc47 = L.marker(
+                [-3.776, -38.533],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_8ed508ef734c04fcbf1df0fa71012a68 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_8941a6629544d126d6be1f25025bfc47.bindTooltip(
+                `<div>
+                     Fortaleza (SBFZ): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_8941a6629544d126d6be1f25025bfc47.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8941a6629544d126d6be1f25025bfc47.setIcon(div_icon_8ed508ef734c04fcbf1df0fa71012a68);
+            
+    
+            var marker_762572ba6c8b68c53ea5cc1894891983 = L.marker(
+                [-5.768, -35.376],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_38ae221368828b289b8faf5849a43c74 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_762572ba6c8b68c53ea5cc1894891983.bindTooltip(
+                `<div>
+                     Natal (SBSG): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_762572ba6c8b68c53ea5cc1894891983.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_762572ba6c8b68c53ea5cc1894891983.setIcon(div_icon_38ae221368828b289b8faf5849a43c74);
+            
+    
+            var marker_47d3c8f315c9cfcbb9551375b48e9658 = L.marker(
+                [-7.148, -34.951],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_661e6b85d222fed5d21617ec8492a2de = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #b91e02ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        32\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_47d3c8f315c9cfcbb9551375b48e9658.bindTooltip(
+                `<div>
+                     João Pessoa (SBJP): 32.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_47d3c8f315c9cfcbb9551375b48e9658.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_47d3c8f315c9cfcbb9551375b48e9658.setIcon(div_icon_661e6b85d222fed5d21617ec8492a2de);
+            
+    
+            var marker_b6cd347ec6ab1a994d5dbd148b9eef4a = L.marker(
+                [-8.126, -34.923],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_66e7e43e7baf0aae163e7e3553f162f4 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_b6cd347ec6ab1a994d5dbd148b9eef4a.bindTooltip(
+                `<div>
+                     Recife (SBRF): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_b6cd347ec6ab1a994d5dbd148b9eef4a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b6cd347ec6ab1a994d5dbd148b9eef4a.setIcon(div_icon_66e7e43e7baf0aae163e7e3553f162f4);
+            
+    
+            var marker_1cfccfaf810cd13f750cf1f14adacb58 = L.marker(
+                [-9.511, -35.792],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_5319a6f372b697ecce2f7233d2939d8b = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_1cfccfaf810cd13f750cf1f14adacb58.bindTooltip(
+                `<div>
+                     Maceió (SBMO): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_1cfccfaf810cd13f750cf1f14adacb58.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_1cfccfaf810cd13f750cf1f14adacb58.setIcon(div_icon_5319a6f372b697ecce2f7233d2939d8b);
+            
+    
+            var marker_95b67458e051f5709d97518314cfbbc7 = L.marker(
+                [-10.984, -37.07],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_4f6703d8f3865f454c5582f60abc69fb = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_95b67458e051f5709d97518314cfbbc7.bindTooltip(
+                `<div>
+                     Aracaju (SBAR): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_95b67458e051f5709d97518314cfbbc7.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_95b67458e051f5709d97518314cfbbc7.setIcon(div_icon_4f6703d8f3865f454c5582f60abc69fb);
+            
+    
+            var marker_f2a970ae85096bb12d9a398c247e4bc0 = L.marker(
+                [-12.911, -38.331],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_c272662554ce7745ff5021936aa2404c = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_f2a970ae85096bb12d9a398c247e4bc0.bindTooltip(
+                `<div>
+                     Salvador (SBSV): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_f2a970ae85096bb12d9a398c247e4bc0.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f2a970ae85096bb12d9a398c247e4bc0.setIcon(div_icon_c272662554ce7745ff5021936aa2404c);
+            
+    
+            var marker_b866da35c9563c809b4633b86d4c7cdd = L.marker(
+                [-14.816, -39.033],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_4fbb8d5a300098da282b1351b695c538 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #b91e02ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        32\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_b866da35c9563c809b4633b86d4c7cdd.bindTooltip(
+                `<div>
+                     Ilhéus (SBIL): 32.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_b866da35c9563c809b4633b86d4c7cdd.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b866da35c9563c809b4633b86d4c7cdd.setIcon(div_icon_4fbb8d5a300098da282b1351b695c538);
+            
+    
+            var marker_fa4d5105545cd121b9cef0e6244f35d7 = L.marker(
+                [-16.439, -39.081],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_552ddfaad6a37de9fe667321c4313651 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_fa4d5105545cd121b9cef0e6244f35d7.bindTooltip(
+                `<div>
+                     Porto Seguro (SBPS): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_fa4d5105545cd121b9cef0e6244f35d7.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_fa4d5105545cd121b9cef0e6244f35d7.setIcon(div_icon_552ddfaad6a37de9fe667321c4313651);
+            
+    
+            var marker_72524c1835addb2704abc112c3dbe3f0 = L.marker(
+                [-5.202, -37.364],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_7b917c911a48302886b09f3803e62509 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_72524c1835addb2704abc112c3dbe3f0.bindTooltip(
+                `<div>
+                     Mossoró (SBMS): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_72524c1835addb2704abc112c3dbe3f0.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_72524c1835addb2704abc112c3dbe3f0.setIcon(div_icon_7b917c911a48302886b09f3803e62509);
+            
+    
+            var marker_8047f6800f0690530a626d32f6be6b42 = L.marker(
+                [-9.367, -40.565],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_8fc267f136dc7224b862c1c6a4e15016 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #ac6f6fff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        38\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_8047f6800f0690530a626d32f6be6b42.bindTooltip(
+                `<div>
+                     Petrolina (SBPL): 38.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_8047f6800f0690530a626d32f6be6b42.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8047f6800f0690530a626d32f6be6b42.setIcon(div_icon_8fc267f136dc7224b862c1c6a4e15016);
+            
+    
+            var marker_10ef8800129d9deaddf60ff08d2da36b = L.marker(
+                [-12.482, -41.277],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_9c7bec4bc5323a2a786795fc16d83fa1 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #7a0403ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        35\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_10ef8800129d9deaddf60ff08d2da36b.bindTooltip(
+                `<div>
+                     Lençóis (SBLE): 35.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_10ef8800129d9deaddf60ff08d2da36b.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_10ef8800129d9deaddf60ff08d2da36b.setIcon(div_icon_9c7bec4bc5323a2a786795fc16d83fa1);
+            
+    
+            var marker_6d21a88c1d847515e071759e9ee2b1fd = L.marker(
+                [-5.53, -47.458],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_98a6da1e1195aac971edd457d7ffe73b = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #b91e02ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        32\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_6d21a88c1d847515e071759e9ee2b1fd.bindTooltip(
+                `<div>
+                     Imperatriz (SBIZ): 32.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_6d21a88c1d847515e071759e9ee2b1fd.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_6d21a88c1d847515e071759e9ee2b1fd.setIcon(div_icon_98a6da1e1195aac971edd457d7ffe73b);
+            
+    
+            var marker_77f98ccc41130dca6a7ccb5c8d0e89c6 = L.marker(
+                [-7.219, -39.27],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_7241a21035d16ede76e5584c66fd36dc = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #8b5959ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        37\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_77f98ccc41130dca6a7ccb5c8d0e89c6.bindTooltip(
+                `<div>
+                     Juazeiro do Norte (SBJU): 37.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_77f98ccc41130dca6a7ccb5c8d0e89c6.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_77f98ccc41130dca6a7ccb5c8d0e89c6.setIcon(div_icon_7241a21035d16ede76e5584c66fd36dc);
+            
+    
+            var marker_15e101ddfef397ef0df4ed57f54740cd = L.marker(
+                [-9.4, -38.25],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_0e84f7da597dae6cc807987b6998568d = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #ac6f6fff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        38\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_15e101ddfef397ef0df4ed57f54740cd.bindTooltip(
+                `<div>
+                     Paulo Afonso (SBUF): 38.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_15e101ddfef397ef0df4ed57f54740cd.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_15e101ddfef397ef0df4ed57f54740cd.setIcon(div_icon_0e84f7da597dae6cc807987b6998568d);
+            
+    
+            var marker_4112b5b6a3b0f5d41edb3c4da294c62d = L.marker(
+                [-7.27, -35.895],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_2c4afaacd87afe70c919d031e95fa353 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_4112b5b6a3b0f5d41edb3c4da294c62d.bindTooltip(
+                `<div>
+                     Campina Grande (SBKG): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_4112b5b6a3b0f5d41edb3c4da294c62d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_4112b5b6a3b0f5d41edb3c4da294c62d.setIcon(div_icon_2c4afaacd87afe70c919d031e95fa353);
+            
+    
+            var marker_cf446c288d30f27bde7024d935d1cb5e = L.marker(
+                [-3.855, -32.423],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_d9e510a76df66c9e1aa5d8717250f4a0 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_cf446c288d30f27bde7024d935d1cb5e.bindTooltip(
+                `<div>
+                     Fernando de Noronha (SBFN): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_cf446c288d30f27bde7024d935d1cb5e.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_cf446c288d30f27bde7024d935d1cb5e.setIcon(div_icon_d9e510a76df66c9e1aa5d8717250f4a0);
+            
+    
+            var marker_a83034575d8d01f905e7a40b051b9ab0 = L.marker(
+                [-15.867, -47.933],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_dc9e4e807f3d4b83c995c9c46c58e1ad = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #d2e935ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        20\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_a83034575d8d01f905e7a40b051b9ab0.bindTooltip(
+                `<div>
+                     Brasília (SBBR): 20.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_a83034575d8d01f905e7a40b051b9ab0.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_a83034575d8d01f905e7a40b051b9ab0.setIcon(div_icon_dc9e4e807f3d4b83c995c9c46c58e1ad);
+            
+    
+            var marker_d4fc0a6e150554f89b2e00d59abd99d5 = L.marker(
+                [-16.632, -49.221],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_62e30b9a26cbb956a7d3946cfc05ef63 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_d4fc0a6e150554f89b2e00d59abd99d5.bindTooltip(
+                `<div>
+                     Goiânia (SBGO): 28.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_d4fc0a6e150554f89b2e00d59abd99d5.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_d4fc0a6e150554f89b2e00d59abd99d5.setIcon(div_icon_62e30b9a26cbb956a7d3946cfc05ef63);
+            
+    
+            var marker_ffd4cb1c7860d2a3363095b45cf18f47 = L.marker(
+                [-15.653, -56.116],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_b53e0308e0bf27cab3050696b2243890 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #a71401ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        33\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_ffd4cb1c7860d2a3363095b45cf18f47.bindTooltip(
+                `<div>
+                     Cuiabá (SBCY): 33.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_ffd4cb1c7860d2a3363095b45cf18f47.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ffd4cb1c7860d2a3363095b45cf18f47.setIcon(div_icon_b53e0308e0bf27cab3050696b2243890);
+            
+    
+            var marker_215dbb725534fc3dd4c8e085e993615e = L.marker(
+                [-20.469, -54.672],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_53897ac7c41da5a697b8164a2093553c = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_215dbb725534fc3dd4c8e085e993615e.bindTooltip(
+                `<div>
+                     Campo Grande (SBCG): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_215dbb725534fc3dd4c8e085e993615e.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_215dbb725534fc3dd4c8e085e993615e.setIcon(div_icon_53897ac7c41da5a697b8164a2093553c);
+            
+    
+            var marker_6c3d63568f39ba50f63d919d5ac792d4 = L.marker(
+                [-19.01, -57.667],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_1c60addba6e9e1ac2dfc0ca8523cd3e4 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_6c3d63568f39ba50f63d919d5ac792d4.bindTooltip(
+                `<div>
+                     Corumbá (SBCR): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_6c3d63568f39ba50f63d919d5ac792d4.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_6c3d63568f39ba50f63d919d5ac792d4.setIcon(div_icon_1c60addba6e9e1ac2dfc0ca8523cd3e4);
+            
+    
+            var marker_df9d4a921a5e9b2bf8a03b10cab08399 = L.marker(
+                [-9.872, -56.106],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_7aa4ee78ba6b854bf8ccff6ae4604572 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_df9d4a921a5e9b2bf8a03b10cab08399.bindTooltip(
+                `<div>
+                     Alta Floresta (SBAT): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_df9d4a921a5e9b2bf8a03b10cab08399.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_df9d4a921a5e9b2bf8a03b10cab08399.setIcon(div_icon_7aa4ee78ba6b854bf8ccff6ae4604572);
+            
+    
+            var marker_7d08e17403e8949dfea7dd80fc6ea054 = L.marker(
+                [-22.55, -55.703],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_c4fd1d0398424fb3cca5c22340b21a37 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_7d08e17403e8949dfea7dd80fc6ea054.bindTooltip(
+                `<div>
+                     Ponta Porã (SBPP): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_7d08e17403e8949dfea7dd80fc6ea054.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_7d08e17403e8949dfea7dd80fc6ea054.setIcon(div_icon_c4fd1d0398424fb3cca5c22340b21a37);
+            
+    
+            var marker_7d6f74763991a685fe7f225edb939ed9 = L.marker(
+                [-15.861, -52.389],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_de776167b33891c22d9f9f122b03993e = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_7d6f74763991a685fe7f225edb939ed9.bindTooltip(
+                `<div>
+                     Barra do Garças (SBBW): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_7d6f74763991a685fe7f225edb939ed9.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_7d6f74763991a685fe7f225edb939ed9.setIcon(div_icon_de776167b33891c22d9f9f122b03993e);
+            
+    
+            var marker_191191e6f089542db96ca64af5f436f3 = L.marker(
+                [-19.851, -43.951],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_640fb4396ee531e355bfa827087aa7c0 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fc8423ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        26\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_191191e6f089542db96ca64af5f436f3.bindTooltip(
+                `<div>
+                     Belo Horizonte (SBBH): 26.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_191191e6f089542db96ca64af5f436f3.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_191191e6f089542db96ca64af5f436f3.setIcon(div_icon_640fb4396ee531e355bfa827087aa7c0);
+            
+    
+            var marker_65c5caf579568cb4f598c63b92ac6336 = L.marker(
+                [-20.258, -40.286],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_96d3890fe7b485e28dad2bbfb1c6b597 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_65c5caf579568cb4f598c63b92ac6336.bindTooltip(
+                `<div>
+                     Vitória (SBVT): 27.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_65c5caf579568cb4f598c63b92ac6336.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_65c5caf579568cb4f598c63b92ac6336.setIcon(div_icon_96d3890fe7b485e28dad2bbfb1c6b597);
+            
+    
+            var marker_8b51e1c31597a16e0ae382f350887648 = L.marker(
+                [-22.91, -43.163],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_c2c7dea3bf63371f977bf2ba6d58ebb1 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_8b51e1c31597a16e0ae382f350887648.bindTooltip(
+                `<div>
+                     Rio de Janeiro (SBRJ): 27.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_8b51e1c31597a16e0ae382f350887648.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8b51e1c31597a16e0ae382f350887648.setIcon(div_icon_c2c7dea3bf63371f977bf2ba6d58ebb1);
+            
+    
+            var marker_ff5daeb8b9a0b9b41fee4f8718e92128 = L.marker(
+                [-23.627, -46.655],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_4acef0783277d75df481a91012469c2d = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fe9b2dff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        25\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_ff5daeb8b9a0b9b41fee4f8718e92128.bindTooltip(
+                `<div>
+                     São Paulo (SBSP): 25.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_ff5daeb8b9a0b9b41fee4f8718e92128.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ff5daeb8b9a0b9b41fee4f8718e92128.setIcon(div_icon_4acef0783277d75df481a91012469c2d);
+            
+    
+            var marker_9cbf27958adff7c9ea3e0f3ab32d0754 = L.marker(
+                [-23.007, -47.135],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_1342d25175a2118b6841a455e33b3d92 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_9cbf27958adff7c9ea3e0f3ab32d0754.bindTooltip(
+                `<div>
+                     Campinas (SBKP): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_9cbf27958adff7c9ea3e0f3ab32d0754.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_9cbf27958adff7c9ea3e0f3ab32d0754.setIcon(div_icon_1342d25175a2118b6841a455e33b3d92);
+            
+    
+            var marker_4ad019a8f321e654b27e57c369342f9d = L.marker(
+                [-18.883, -48.226],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_ac052aca026a1b0eb851b4f073447ab1 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_4ad019a8f321e654b27e57c369342f9d.bindTooltip(
+                `<div>
+                     Uberlândia (SBUL): 27.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_4ad019a8f321e654b27e57c369342f9d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_4ad019a8f321e654b27e57c369342f9d.setIcon(div_icon_ac052aca026a1b0eb851b4f073447ab1);
+            
+    
+            var marker_2a6ca6158b5019418893d82227db5197 = L.marker(
+                [-21.134, -47.774],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_faaa9972d40355875e704ea41c6fa2f7 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_2a6ca6158b5019418893d82227db5197.bindTooltip(
+                `<div>
+                     Ribeirão Preto (SBRP): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_2a6ca6158b5019418893d82227db5197.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_2a6ca6158b5019418893d82227db5197.setIcon(div_icon_faaa9972d40355875e704ea41c6fa2f7);
+            
+    
+            var marker_c21c74d73ab51349134e2b942840b48d = L.marker(
+                [-16.705, -43.819],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_69785360ba1d8ba575f39c2bff3a0794 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_c21c74d73ab51349134e2b942840b48d.bindTooltip(
+                `<div>
+                     Montes Claros (SBMK): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_c21c74d73ab51349134e2b942840b48d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_c21c74d73ab51349134e2b942840b48d.setIcon(div_icon_69785360ba1d8ba575f39c2bff3a0794);
+            
+    
+            var marker_137e95ea8f0e3bc273ac8a4954584fce = L.marker(
+                [-19.471, -42.488],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_c6d34e533b779e7e352c205592736934 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_137e95ea8f0e3bc273ac8a4954584fce.bindTooltip(
+                `<div>
+                     Ipatinga (SBIP): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_137e95ea8f0e3bc273ac8a4954584fce.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_137e95ea8f0e3bc273ac8a4954584fce.setIcon(div_icon_c6d34e533b779e7e352c205592736934);
+            
+    
+            var marker_9a767b14734a200fe01f8d43de02fbc9 = L.marker(
+                [-19.765, -47.965],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_9334913e77643e08aa8e0d34aa72d66d = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_9a767b14734a200fe01f8d43de02fbc9.bindTooltip(
+                `<div>
+                     Uberaba (SBUR): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_9a767b14734a200fe01f8d43de02fbc9.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_9a767b14734a200fe01f8d43de02fbc9.setIcon(div_icon_9334913e77643e08aa8e0d34aa72d66d);
+            
+    
+            var marker_a5afc8a5f1b53ea81ab9c4205337eaf7 = L.marker(
+                [-22.175, -51.427],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_d0175bb7328b029216fefa371ea1371e = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #b91e02ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        32\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_a5afc8a5f1b53ea81ab9c4205337eaf7.bindTooltip(
+                `<div>
+                     Presidente Prudente (SBDN): 32.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_a5afc8a5f1b53ea81ab9c4205337eaf7.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_a5afc8a5f1b53ea81ab9c4205337eaf7.setIcon(div_icon_d0175bb7328b029216fefa371ea1371e);
+            
+    
+            var marker_69aaf78e1c4b17174a7d423bd9dbb117 = L.marker(
+                [-20.817, -49.407],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_89790cddf2c827a68f1b2c5689d36db3 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #b91e02ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        32\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_69aaf78e1c4b17174a7d423bd9dbb117.bindTooltip(
+                `<div>
+                     São José do Rio Preto (SBSR): 32.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_69aaf78e1c4b17174a7d423bd9dbb117.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_69aaf78e1c4b17174a7d423bd9dbb117.setIcon(div_icon_89790cddf2c827a68f1b2c5689d36db3);
+            
+    
+            var marker_86b253c94d06be49ea8d71a74b3e1f94 = L.marker(
+                [-22.343, -41.766],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_042234112bbffda84b1e3f2aa2af4afd = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fc8423ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        26\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_86b253c94d06be49ea8d71a74b3e1f94.bindTooltip(
+                `<div>
+                     Macaé (SBME): 26.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_86b253c94d06be49ea8d71a74b3e1f94.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_86b253c94d06be49ea8d71a74b3e1f94.setIcon(div_icon_042234112bbffda84b1e3f2aa2af4afd);
+            
+    
+            var marker_8d375bb90113a3c18e86d1634da06bb1 = L.marker(
+                [-25.595, -54.488],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_391199e0f3af6da62c2a0d9bdd9623ab = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fc8423ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        26\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_8d375bb90113a3c18e86d1634da06bb1.bindTooltip(
+                `<div>
+                     Foz do Iguaçu (SBFI): 26.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_8d375bb90113a3c18e86d1634da06bb1.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_8d375bb90113a3c18e86d1634da06bb1.setIcon(div_icon_391199e0f3af6da62c2a0d9bdd9623ab);
+            
+    
+            var marker_f0289989ef9ba5e9550fa2f9e40227fa = L.marker(
+                [-23.334, -51.13],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_9927cd7969f5e159447d5248f7132330 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fc8423ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        26\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_f0289989ef9ba5e9550fa2f9e40227fa.bindTooltip(
+                `<div>
+                     Londrina (SBLO): 26.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_f0289989ef9ba5e9550fa2f9e40227fa.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f0289989ef9ba5e9550fa2f9e40227fa.setIcon(div_icon_9927cd7969f5e159447d5248f7132330);
+            
+    
+            var marker_5b485bf74a67c32c86e17dbf825984a7 = L.marker(
+                [-27.671, -48.547],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_ecc92e847d0c821e6b23caffd5364f91 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_5b485bf74a67c32c86e17dbf825984a7.bindTooltip(
+                `<div>
+                     Florianópolis (SBFL): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_5b485bf74a67c32c86e17dbf825984a7.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_5b485bf74a67c32c86e17dbf825984a7.setIcon(div_icon_ecc92e847d0c821e6b23caffd5364f91);
+            
+    
+            var marker_60496de0995e78f56ac93c3833084aab = L.marker(
+                [-26.224, -48.797],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_2dd7836644403af0a014fc7fd7d2cec8 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_60496de0995e78f56ac93c3833084aab.bindTooltip(
+                `<div>
+                     Joinville (SBJV): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_60496de0995e78f56ac93c3833084aab.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_60496de0995e78f56ac93c3833084aab.setIcon(div_icon_2dd7836644403af0a014fc7fd7d2cec8);
+            
+    
+            var marker_b8497580627ed01665f103e748f69bcc = L.marker(
+                [-26.88, -48.651],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_5ae64d15eba57e57f084e3e916a7e9c3 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_b8497580627ed01665f103e748f69bcc.bindTooltip(
+                `<div>
+                     Navegantes (SBNF): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_b8497580627ed01665f103e748f69bcc.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b8497580627ed01665f103e748f69bcc.setIcon(div_icon_5ae64d15eba57e57f084e3e916a7e9c3);
+            
+    
+            var marker_ef45b94cc1ba5b1ee2f8ceaeb22389e1 = L.marker(
+                [-29.994, -51.171],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_ec7fec0292b05005a04bde47c8cb27ec = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_ef45b94cc1ba5b1ee2f8ceaeb22389e1.bindTooltip(
+                `<div>
+                     Porto Alegre (SBPA): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_ef45b94cc1ba5b1ee2f8ceaeb22389e1.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ef45b94cc1ba5b1ee2f8ceaeb22389e1.setIcon(div_icon_ec7fec0292b05005a04bde47c8cb27ec);
+            
+    
+            var marker_b7f1926794d2c487cde8f17992e6b357 = L.marker(
+                [-29.195, -51.189],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_4d2cf2558a4147bfc5b87f6797b09345 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_b7f1926794d2c487cde8f17992e6b357.bindTooltip(
+                `<div>
+                     Caxias do Sul (SBCX): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_b7f1926794d2c487cde8f17992e6b357.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b7f1926794d2c487cde8f17992e6b357.setIcon(div_icon_4d2cf2558a4147bfc5b87f6797b09345);
+            
+    
+            var marker_11a9d764075917f96a27dc4b24d5ecdb = L.marker(
+                [-31.717, -52.328],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_603b1838967c93a741ff22e5f6a7c7ab = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #a71401ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        33\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_11a9d764075917f96a27dc4b24d5ecdb.bindTooltip(
+                `<div>
+                     Pelotas (SBPK): 33.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_11a9d764075917f96a27dc4b24d5ecdb.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_11a9d764075917f96a27dc4b24d5ecdb.setIcon(div_icon_603b1838967c93a741ff22e5f6a7c7ab);
+            
+    
+            var marker_3580ef38cf0e574e7e9f476ddff19fc9 = L.marker(
+                [-23.476, -52.017],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_3e55d2884aa7945b3667fae30e6ace81 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_3580ef38cf0e574e7e9f476ddff19fc9.bindTooltip(
+                `<div>
+                     Maringá (SBMG): 28.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_3580ef38cf0e574e7e9f476ddff19fc9.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_3580ef38cf0e574e7e9f476ddff19fc9.setIcon(div_icon_3e55d2884aa7945b3667fae30e6ace81);
+            
+    
+            var marker_ecb4556b671ebdb326e98a4d0a797409 = L.marker(
+                [-25.0, -53.501],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_ff0029622e6ae124db475d4a592b942e = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_ecb4556b671ebdb326e98a4d0a797409.bindTooltip(
+                `<div>
+                     Cascavel (SBCA): 28.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_ecb4556b671ebdb326e98a4d0a797409.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ecb4556b671ebdb326e98a4d0a797409.setIcon(div_icon_ff0029622e6ae124db475d4a592b942e);
+            
+    
+            var marker_e4610391b8f5dae2c0c3554834b974bb = L.marker(
+                [-27.132, -52.662],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_90af13a896ad187d163e7400ab435cd1 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_e4610391b8f5dae2c0c3554834b974bb.bindTooltip(
+                `<div>
+                     Chapecó (SBCH): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_e4610391b8f5dae2c0c3554834b974bb.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_e4610391b8f5dae2c0c3554834b974bb.setIcon(div_icon_90af13a896ad187d163e7400ab435cd1);
+            
+    
+            var marker_af27c82b6d4b945092eeb74d69fda0db = L.marker(
+                [-29.711, -53.688],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_c08f9e5f25d58dca6926ed7c390bd5d8 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_af27c82b6d4b945092eeb74d69fda0db.bindTooltip(
+                `<div>
+                     Santa Maria (SBSM): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_af27c82b6d4b945092eeb74d69fda0db.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_af27c82b6d4b945092eeb74d69fda0db.setIcon(div_icon_c08f9e5f25d58dca6926ed7c390bd5d8);
+            
+    
+            var marker_3e23f6be94aa662e56418a9e8e04473a = L.marker(
+                [-25.529, -49.176],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_7fa99cc62d09f36331e3859579120aa0 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_3e23f6be94aa662e56418a9e8e04473a.bindTooltip(
+                `<div>
+                     Curitiba (SBCT): 27.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_3e23f6be94aa662e56418a9e8e04473a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_3e23f6be94aa662e56418a9e8e04473a.setIcon(div_icon_7fa99cc62d09f36331e3859579120aa0);
+            
+    
+            var marker_83ab39064fd7c31eec91a64ef8c67981 = L.marker(
+                [-34.838, -56.031],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_9a5ed5569bfcfbee89d59c9e1128c473 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_83ab39064fd7c31eec91a64ef8c67981.bindTooltip(
+                `<div>
+                     Montevideo (SUMU): 27.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_83ab39064fd7c31eec91a64ef8c67981.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_83ab39064fd7c31eec91a64ef8c67981.setIcon(div_icon_9a5ed5569bfcfbee89d59c9e1128c473);
+            
+    
+            var marker_e383eb384f77e6ea52d035853fcb1814 = L.marker(
+                [-34.559, -58.416],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_13dbedd881122afa6b819a8f8b75b2a1 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_e383eb384f77e6ea52d035853fcb1814.bindTooltip(
+                `<div>
+                     Buenos Aires (SABE): 28.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_e383eb384f77e6ea52d035853fcb1814.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_e383eb384f77e6ea52d035853fcb1814.setIcon(div_icon_13dbedd881122afa6b819a8f8b75b2a1);
+            
+    
+            var marker_510d714aca5c49da86c7c7666e9eb093 = L.marker(
+                [-33.393, -70.786],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_579b31e79aaad654d684bf952b3346ff = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #da3907ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        30\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_510d714aca5c49da86c7c7666e9eb093.bindTooltip(
+                `<div>
+                     Santiago (SCEL): 30.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_510d714aca5c49da86c7c7666e9eb093.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_510d714aca5c49da86c7c7666e9eb093.setIcon(div_icon_579b31e79aaad654d684bf952b3346ff);
+            
+    
+            var marker_45140899fa95e0bdb301ff04fc290236 = L.marker(
+                [-25.248, -57.519],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_1bcaf871ccc12433a77c83ffc9c5122a = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_45140899fa95e0bdb301ff04fc290236.bindTooltip(
+                `<div>
+                     Asunción (SGAS): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_45140899fa95e0bdb301ff04fc290236.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_45140899fa95e0bdb301ff04fc290236.setIcon(div_icon_1bcaf871ccc12433a77c83ffc9c5122a);
+            
+    
+            var marker_e48fbe7c801da5f1e2d4c4a88bc9094f = L.marker(
+                [-16.511, -68.182],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_d46b0d8fd577bd8dc19b2dd1a6002247 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e1dd37ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        21\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_e48fbe7c801da5f1e2d4c4a88bc9094f.bindTooltip(
+                `<div>
+                     La Paz (SLLP): 21.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_e48fbe7c801da5f1e2d4c4a88bc9094f.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_e48fbe7c801da5f1e2d4c4a88bc9094f.setIcon(div_icon_d46b0d8fd577bd8dc19b2dd1a6002247);
+            
+    
+            var marker_f6a3da7fdc665a6fcfaabef7c4430add = L.marker(
+                [-16.341, -71.583],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_4fe9f4bbd468031bf016bacbb2d199f9 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fdae35ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        24\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_f6a3da7fdc665a6fcfaabef7c4430add.bindTooltip(
+                `<div>
+                     Arequipa (SPQU): 24.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_f6a3da7fdc665a6fcfaabef7c4430add.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f6a3da7fdc665a6fcfaabef7c4430add.setIcon(div_icon_4fe9f4bbd468031bf016bacbb2d199f9);
+            
+    
+            var marker_790df12b493b1cdee12ca2a5573e74d0 = L.marker(
+                [-17.645, -63.135],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_15645eb1058826e4633f68180320a5a0 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_790df12b493b1cdee12ca2a5573e74d0.bindTooltip(
+                `<div>
+                     Santa Cruz (SLVR): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_790df12b493b1cdee12ca2a5573e74d0.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_790df12b493b1cdee12ca2a5573e74d0.setIcon(div_icon_15645eb1058826e4633f68180320a5a0);
+            
+    
+            var marker_23b22100dfa94b05eb83b1cb3db3cafd = L.marker(
+                [-17.421, -66.179],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_42e5da16f0bcefaba158b0057816a1d5 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #a71401ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        33\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_23b22100dfa94b05eb83b1cb3db3cafd.bindTooltip(
+                `<div>
+                     Cochabamba (SLCB): 33.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_23b22100dfa94b05eb83b1cb3db3cafd.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_23b22100dfa94b05eb83b1cb3db3cafd.setIcon(div_icon_42e5da16f0bcefaba158b0057816a1d5);
+            
+    
+            var marker_87b5c5c0de4b550646f3697d3599d9dc = L.marker(
+                [-23.45, -70.441],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_c2b1bc6b1b0cd4a409989b2bc90810b3 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f8be39ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        23\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_87b5c5c0de4b550646f3697d3599d9dc.bindTooltip(
+                `<div>
+                     Antofagasta (SCFA): 23.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_87b5c5c0de4b550646f3697d3599d9dc.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_87b5c5c0de4b550646f3697d3599d9dc.setIcon(div_icon_c2b1bc6b1b0cd4a409989b2bc90810b3);
+            
+    
+            var marker_ac46d211fe3cf6039d95b08372845e7b = L.marker(
+                [-31.324, -64.208],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_8bd7a7a30847102cdf7921c7ed550ded = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #bef434ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        19\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_ac46d211fe3cf6039d95b08372845e7b.bindTooltip(
+                `<div>
+                     Córdoba (SACO): 19.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_ac46d211fe3cf6039d95b08372845e7b.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_ac46d211fe3cf6039d95b08372845e7b.setIcon(div_icon_8bd7a7a30847102cdf7921c7ed550ded);
+            
+    
+            var marker_a1d53fd12ef840cf068aa833205d0d4d = L.marker(
+                [-24.856, -65.486],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_00977d1663a4c6219170b7cf13a9d58f = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #920b01ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        34\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_a1d53fd12ef840cf068aa833205d0d4d.bindTooltip(
+                `<div>
+                     Salta (SASA): 34.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_a1d53fd12ef840cf068aa833205d0d4d.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_a1d53fd12ef840cf068aa833205d0d4d.setIcon(div_icon_00977d1663a4c6219170b7cf13a9d58f);
+            
+    
+            var marker_779d238096464f4e5246c8fe1cbf2285 = L.marker(
+                [-32.918, -60.782],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_b66cb1160b2f9e6eda06b58cae9144f6 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_779d238096464f4e5246c8fe1cbf2285.bindTooltip(
+                `<div>
+                     Rosário (SAAR): 28.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_779d238096464f4e5246c8fe1cbf2285.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_779d238096464f4e5246c8fe1cbf2285.setIcon(div_icon_b66cb1160b2f9e6eda06b58cae9144f6);
+            
+    
+            var marker_e733aa060498a28457e52cf3f11c01b0 = L.marker(
+                [-29.918, -71.201],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_2c38edaaddbbf57be30dd125a6480d46 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fc8423ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        26\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_e733aa060498a28457e52cf3f11c01b0.bindTooltip(
+                `<div>
+                     La Serena (SCSE): 26.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_e733aa060498a28457e52cf3f11c01b0.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_e733aa060498a28457e52cf3f11c01b0.setIcon(div_icon_2c38edaaddbbf57be30dd125a6480d46);
+            
+    
+            var marker_b6e45877aeba8e0dce21781a4841bdb7 = L.marker(
+                [-13.536, -71.939],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_8ecd6d36d8d6ed01ca2c30069eea23af = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e1dd37ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        21\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_b6e45877aeba8e0dce21781a4841bdb7.bindTooltip(
+                `<div>
+                     Cuzco (SPZO): 21.0 °C (METAR 15:30)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_b6e45877aeba8e0dce21781a4841bdb7.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b6e45877aeba8e0dce21781a4841bdb7.setIcon(div_icon_8ecd6d36d8d6ed01ca2c30069eea23af);
+            
+    
+            var marker_857ab82fa355d261c511befae853d9b5 = L.marker(
+                [-32.832, -68.793],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_8c8bd5a84f87c79b4182623a946feb7a = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_857ab82fa355d261c511befae853d9b5.bindTooltip(
+                `<div>
+                     Mendoza (SAME): 28.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_857ab82fa355d261c511befae853d9b5.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_857ab82fa355d261c511befae853d9b5.setIcon(div_icon_8c8bd5a84f87c79b4182623a946feb7a);
+            
+    
+            var marker_11a50024fdff432bd1edbd51adc61531 = L.marker(
+                [-26.841, -65.105],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_d696b25e338ba75a6da11e78549ebada = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #7a0403ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        35\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_11a50024fdff432bd1edbd51adc61531.bindTooltip(
+                `<div>
+                     Tucumán (SANT): 35.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_11a50024fdff432bd1edbd51adc61531.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_11a50024fdff432bd1edbd51adc61531.setIcon(div_icon_d696b25e338ba75a6da11e78549ebada);
+            
+    
+            var marker_68795031f11438c8af7d5ed5daa4ed82 = L.marker(
+                [-30.97, -55.474],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_048eecaa531c6282c398bf34cfe2068a = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_68795031f11438c8af7d5ed5daa4ed82.bindTooltip(
+                `<div>
+                     Rivera (SURV): 27.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_68795031f11438c8af7d5ed5daa4ed82.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_68795031f11438c8af7d5ed5daa4ed82.setIcon(div_icon_048eecaa531c6282c398bf34cfe2068a);
+            
+    
+            var marker_dfe154c33b557a3e176fda1da0661984 = L.marker(
+                [-34.855, -55.094],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_bdb864231a5c5bfbd66a7eca811dc456 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f05b12ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        28\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_dfe154c33b557a3e176fda1da0661984.bindTooltip(
+                `<div>
+                     Punta del Este (SULS): 28.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_dfe154c33b557a3e176fda1da0661984.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_dfe154c33b557a3e176fda1da0661984.setIcon(div_icon_bdb864231a5c5bfbd66a7eca811dc456);
+            
+    
+            var marker_6d0dd0b7f45e89ce6fbb62e17a8440e5 = L.marker(
+                [-27.755, -64.3],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_549c133b4406aa3855c5c8f5c948bc81 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #c48782ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        39\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_6d0dd0b7f45e89ce6fbb62e17a8440e5.bindTooltip(
+                `<div>
+                     Santiago del Estero (SANE): 39.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_6d0dd0b7f45e89ce6fbb62e17a8440e5.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_6d0dd0b7f45e89ce6fbb62e17a8440e5.setIcon(div_icon_549c133b4406aa3855c5c8f5c948bc81);
+            
+    
+            var marker_0f6d55d5392db789ab310929cd15910b = L.marker(
+                [-29.2103, -59.6833],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_3d9d67502acb3d33647ffd070787024b = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fe9b2dff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        25\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_0f6d55d5392db789ab310929cd15910b.bindTooltip(
+                `<div>
+                     Reconquista (SATR): 25.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_0f6d55d5392db789ab310929cd15910b.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_0f6d55d5392db789ab310929cd15910b.setIcon(div_icon_3d9d67502acb3d33647ffd070787024b);
+            
+    
+            var marker_61cf45b75aa8e6dc2f22971c8a0540c4 = L.marker(
+                [-27.386, -55.969],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_1bf33a30953dfe6cf8d6851fbe06d5ce = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #e5470bff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        29\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_61cf45b75aa8e6dc2f22971c8a0540c4.bindTooltip(
+                `<div>
+                     Posadas (SARP): 29.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_61cf45b75aa8e6dc2f22971c8a0540c4.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_61cf45b75aa8e6dc2f22971c8a0540c4.setIcon(div_icon_1bf33a30953dfe6cf8d6851fbe06d5ce);
+            
+    
+            var marker_177341265fead2f6101147e0bc6eac7e = L.marker(
+                [-19.247, -65.15],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_cc17695b913eb18512c32e79c6b8b02e = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fc8423ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        26\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_177341265fead2f6101147e0bc6eac7e.bindTooltip(
+                `<div>
+                     Sucre (SLAL): 26.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_177341265fead2f6101147e0bc6eac7e.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_177341265fead2f6101147e0bc6eac7e.setIcon(div_icon_cc17695b913eb18512c32e79c6b8b02e);
+            
+    
+            var marker_c9476a5016a68804d43abed955f79a3a = L.marker(
+                [-12.024, -77.113],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_f7b03223a788618436e64a240a3d5e72 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_c9476a5016a68804d43abed955f79a3a.bindTooltip(
+                `<div>
+                     Lima (SPJC): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_c9476a5016a68804d43abed955f79a3a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_c9476a5016a68804d43abed955f79a3a.setIcon(div_icon_f7b03223a788618436e64a240a3d5e72);
+            
+    
+            var marker_529792ffc8540d5b1849386b2144f8a3 = L.marker(
+                [-31.712, -60.812],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_f183b09cf45722bbebba24c3201cf4ba = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #fe9b2dff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        25\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_529792ffc8540d5b1849386b2144f8a3.bindTooltip(
+                `<div>
+                     Santa Fé (SAAV): 25.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_529792ffc8540d5b1849386b2144f8a3.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_529792ffc8540d5b1849386b2144f8a3.setIcon(div_icon_f183b09cf45722bbebba24c3201cf4ba);
+            
+    
+            var marker_a7c6dd7877255f8d4aee32677bca4d78 = L.marker(
+                [-37.932, -57.581],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_c73b3a6f5384c76839ed21c9f0594657 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #acfb38ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        18\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_a7c6dd7877255f8d4aee32677bca4d78.bindTooltip(
+                `<div>
+                     Mar del Plata (SAZM): 18.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_a7c6dd7877255f8d4aee32677bca4d78.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_a7c6dd7877255f8d4aee32677bca4d78.setIcon(div_icon_c73b3a6f5384c76839ed21c9f0594657);
+            
+    
+            var marker_b93bed8bbc1f2f703ee660adbbbbfde4 = L.marker(
+                [-41.151, -71.157],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_d40d3197b11d772ada2896dcd916cf11 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #61fc6cff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        15\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_b93bed8bbc1f2f703ee660adbbbbfde4.bindTooltip(
+                `<div>
+                     Bariloche (SAZS): 15.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_b93bed8bbc1f2f703ee660adbbbbfde4.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_b93bed8bbc1f2f703ee660adbbbbfde4.setIcon(div_icon_d40d3197b11d772ada2896dcd916cf11);
+            
+    
+            var marker_50f1dd18a5735941fdc0141a5cbd7eac = L.marker(
+                [-0.124, -78.354],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_720f25ae149d946bc91241d80a178160 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f8be39ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        23\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_50f1dd18a5735941fdc0141a5cbd7eac.bindTooltip(
+                `<div>
+                     Quito (SEQM): 23.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_50f1dd18a5735941fdc0141a5cbd7eac.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_50f1dd18a5735941fdc0141a5cbd7eac.setIcon(div_icon_720f25ae149d946bc91241d80a178160);
+            
+    
+            var marker_f23fbf38e65a7f2c5f7d7d99f93cd2ef = L.marker(
+                [-2.158, -79.884],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_2060f83cfd0a6aeb9aff6942c4698824 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f76f1aff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        27\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_f23fbf38e65a7f2c5f7d7d99f93cd2ef.bindTooltip(
+                `<div>
+                     Guayaquil (SEGU): 27.0 °C (METAR 15:11)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_f23fbf38e65a7f2c5f7d7d99f93cd2ef.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_f23fbf38e65a7f2c5f7d7d99f93cd2ef.setIcon(div_icon_2060f83cfd0a6aeb9aff6942c4698824);
+            
+    
+            var marker_0e088b0d62894b3a79c626d79400a09a = L.marker(
+                [4.706, -74.151],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_a77a93661a33c70d97731a9dcd9474e4 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #f8be39ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: black;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        23\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_0e088b0d62894b3a79c626d79400a09a.bindTooltip(
+                `<div>
+                     Bogotá (SKBO): 23.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_0e088b0d62894b3a79c626d79400a09a.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_0e088b0d62894b3a79c626d79400a09a.setIcon(div_icon_a77a93661a33c70d97731a9dcd9474e4);
+            
+    
+            var marker_95a2ebc9536a492dc91a7e88c95ef67b = L.marker(
+                [10.603, -66.991],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_7249451b1cdc6cf3ad672e1254d05d65 = L.divIcon({
+  "html": "\n                    \u003cdiv style=\"\n                        background-color: #cc2b04ff;\n                        border: 1px solid #333;\n                        border-radius: 50%;\n                        width: 24px;\n                        height: 24px;\n                        display: flex;\n                        align-items: center;\n                        justify-content: center;\n                        color: white;\n                        font-size: 8pt;\n                        font-family: sans-serif;\n                        font-weight: bold;\n                        \"\u003e\n                        31\n                    \u003c/div\u003e\n                ",
+  "iconSize": [26, 26],
+  "iconAnchor": [13, 13],
+  "className": "empty",
+});
+        
+    
+            marker_95a2ebc9536a492dc91a7e88c95ef67b.bindTooltip(
+                `<div>
+                     Caracas (SVMI): 31.0 °C (METAR 15:00)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                {
+                    const element = marker_95a2ebc9536a492dc91a7e88c95ef67b.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_95a2ebc9536a492dc91a7e88c95ef67b.setIcon(div_icon_7249451b1cdc6cf3ad672e1254d05d65);
+            
+    
+            L.terminator().addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var marker_dd3c47c1e81adce9a5f03f73d2de7678 = L.marker(
+                [-26.0, -35.0],
+                {
+}
+            ).addTo(map_0e7bf343c6782483e6349f78637014d9);
+        
+    
+            var div_icon_67bd2567f8eee7990421c194c39b7b79 = L.divIcon({
+  "html": "\n                \u003cdiv style=\"\n                    background-color: rgba(255, 255, 255, 0.85);\n                    border: 2px solid black;\n                    border-radius: 5px;\n                    padding: 5px;\n                    text-align: center;\n                    font-family: sans-serif;\n                    font-size: 10pt;\n                    font-weight: bold;\n                    color: black;\n                    \"\u003e\n                    Atualizado em:\u003cbr\u003e18/12/2026 15:51 HBR\n                \u003c/div\u003e\n            ",
+  "iconSize": [200, 36],
+  "iconAnchor": [100, 18],
+  "className": "empty",
+});
+        
+    
+                {
+                    const element = marker_dd3c47c1e81adce9a5f03f73d2de7678.getElement();
+                    if (element) {
+                        element.style.width = "";
+                        element.style.height = "";
+                        element.style.marginLeft = "";
+                        element.style.marginTop = "";
+                    }
+                }
+                marker_dd3c47c1e81adce9a5f03f73d2de7678.setIcon(div_icon_67bd2567f8eee7990421c194c39b7b79);
             
 </script>
 </html>
