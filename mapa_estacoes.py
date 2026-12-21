@@ -55,7 +55,7 @@ hora_num = datetime.now(brasilia_tz).hour
 
 # Pega dados das estações suspeitas só se for à noite.
 if 5 <= hora_num <= 19:
-    for station in stations[:20]:
+    for station in stations[:19]:
         temp, lat, lon = get_station_temperature(station)
         estacoes.append(station)
         temperatures.append(temp if temp is not None else np.nan)  # Aceitar np.nan
@@ -175,10 +175,10 @@ for idx, row in gdf.iterrows():
             ax.text(row.geometry.x, row.geometry.y + 1500, f"Alphaville", color='black', va='center', ha='center', fontsize=8, weight='bold')
         elif idx in [18]:
             ax.text(row.geometry.x, row.geometry.y + 1500, f"SJP Boneca", color='black', va='center', ha='center', fontsize=8, weight='bold')
-        elif idx in [19]:
-            ax.text(row.geometry.x, row.geometry.y - 1500, f"Barreirinha", color='black', va='center', ha='center', fontsize=8, weight='bold')
         if(len(gdf) > 20):
-            if idx in [20]:
+            if idx in [19]:
+            ax.text(row.geometry.x, row.geometry.y - 1500, f"Barreirinha", color='black', va='center', ha='center', fontsize=8, weight='bold')
+            elif idx in [20]:
                 ax.text(row.geometry.x, row.geometry.y + 1500, f"Uberaba", color='black', va='center', ha='center', fontsize=8, weight='bold')
             elif idx in [21]:
                 ax.text(row.geometry.x, row.geometry.y + 1500, f"Vista Alegre", color='black', va='center', ha='center', fontsize=8, weight='bold')
